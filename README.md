@@ -5,7 +5,7 @@
 
 | 바로가기 | |
 |---|---|
-| 대시보드 화면 | [Key Results](#key-results)의 대시보드 캡처 |
+| 대시보드 | [Tableau Public에서 열기](https://public.tableau.com/views/2311_17941409103790/sheet0) |
 | 선행 작업 | [부산 청년 유출 분석](#prior-work-부산-청년-유출-분석) (DX Challenge 2026 Big Data 공모전) |
 | 코드 | 부산 분석의 수집 · 분석 코드만 포함 ([Repository Structure](#repository-structure)) |
 
@@ -30,7 +30,7 @@
 - 공고 수는 하루치 스냅샷 기준이며 채용 인원과 같지 않음
 
 <p align="center">
-  <img src="docs/images/data_job_guide_hero.png" width="90%" alt="데이터 직무 가이드 대시보드">
+  <a href="https://public.tableau.com/views/2311_17941409103790/sheet0"><img src="docs/images/data_job_guide_hero.png" width="90%" alt="데이터 직무 가이드 대시보드"></a>
 </p>
 <p align="center"><sub>「데이터 직무 가이드」. 직무 탭에서 4개 계열을 고르고, 진단 탭에서 산업 · 직무 · 학력 · 경력 조건을 넣으면 지원 가능한 공고와 가장 많이 막는 조건을 보여 줌.</sub></p>
 
