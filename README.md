@@ -148,9 +148,19 @@
 └── docs/images/        # README 그림 (데이터 직무 가이드 대시보드 캡처 포함)
 ```
 
-- 수집 코드 안내: [크롤링/README.md](크롤링/README.md)
-- 분석 재현: [부산_청년유출_분석/README.md](부산_청년유출_분석/README.md)
-- 대시보드 시안과 근거 숫자: [EDA/README.md](EDA/README.md)
+| 폴더 | 자세히 |
+|---|---|
+| `크롤링/` | [크롤링/README.md](크롤링/README.md): 수집 대상 · 파이프라인 · 컬럼 설계 · 실행 방법 |
+| ├ `data/` | [크롤링/data/README.md](크롤링/data/README.md): 사이트별 수집 원본 목록 |
+| ├ `build/` | [크롤링/build/README.md](크롤링/build/README.md): 파이프라인 중간 산출물 |
+| ├ `부산/` | [크롤링/부산/README.md](크롤링/부산/README.md): 최종 산출물 · 확실도별 정확도 · 컬럼 46개 |
+| ├ `분석/` | [크롤링/분석/README.md](크롤링/분석/README.md): 대시보드용 정제 데이터 · 정제 규칙 · 고친 버그 |
+| ├ `분석/수동분류/` | [크롤링/분석/수동분류/README.md](크롤링/분석/수동분류/README.md): 미분류 직종코드 손으로 붙이기 |
+| └ `제외됨/` | [크롤링/제외됨/README.md](크롤링/제외됨/README.md): 의도적으로 뺀 데이터와 이유 |
+| `부산_청년유출_분석/` | [부산_청년유출_분석/README.md](부산_청년유출_분석/README.md): 핵심 결과 · 폴더 구성 · 재현 |
+| ├ `docs/` | [부산_청년유출_분석/docs/README.md](부산_청년유출_분석/docs/README.md): 방법 문서 안내 |
+| └ `선행작업_부산EDA/` | [부산_청년유출_분석/선행작업_부산EDA/README.md](부산_청년유출_분석/선행작업_부산EDA/README.md): 배출 ↔ 수요 미스매치 초기 분석 · 방법론 결정 |
+| `EDA/` | [EDA/README.md](EDA/README.md): 공모전 대시보드 시안 · 근거 데이터 · 검증된 숫자표 |
 
 ## Team
 
