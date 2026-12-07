@@ -39,6 +39,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
 XLSX = BASE / "data" / "부산소재_고등교육기관_졸업자_취업통계_2024.xlsx"
+# 원본 공고는 연락처·재배포 문제로 저장소에 없다 — 크롤링/ 수집 코드로 재생성한다.
 JOBS = BASE.parent / "크롤링" / "분석" / "부산_공고_분석용.csv"
 OUT = BASE / "out"
 csv.field_size_limit(10 ** 9)

@@ -1,7 +1,7 @@
 """부산 수집 진행 현황 — 목표 대비 퍼센트.
 
-실행:  bash 진행상황.sh        한 번 출력
-       bash 진행상황.sh -w     5초마다 갱신
+실행:  python3 src/busan_status.py        한 번 출력
+       python3 src/busan_status.py -w     5초마다 갱신
 """
 import csv, json, subprocess, sys, time
 from pathlib import Path

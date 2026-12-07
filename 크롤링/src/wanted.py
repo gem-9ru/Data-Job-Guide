@@ -11,8 +11,7 @@
              응답에 links.next 가 있어 offset 페이지네이션이 그대로 가능.
 [주의] Referer 를 붙이지 않으면 CloudFront 가 403 을 주는 경우가 있어 항상 지정한다.
 
-[직무 수정] 1차 수집에서 직무 칸에 company.industry_name(= '제조', '판매, 유통')을 넣었는데
-       그건 회사의 **업종**이지 공고의 직무가 아니다.
+[직무] company.industry_name(= '제조', '판매, 유통')은 회사의 **업종**이지 공고의 직무가 아니다.
        실제 직무는 category_tags = [{parent_id:507, id:559}, …] 인데 이름이 없다.
        이름 매핑 엔드포인트를 8개 시도했으나 전부 404, JS 번들에도 없었다.
        대신 목록 URL 이 /wdlist/{부모}/{자식} 구조이고 그 페이지 <title> 이
@@ -44,7 +43,7 @@ if _p.exists():
     CATMAP = json.loads(_p.read_text(encoding="utf-8"))
 
 API = "https://www.wanted.co.kr/api/v4/jobs"
-LIMIT, MAX_PAGES = 100, 120   # 1차 30페이지(3,000건) 상한 → 상향
+LIMIT, MAX_PAGES = 100, 120   # 30페이지(3,000건)로는 전수가 안 된다
 
 def main():
     s = Site("원티드", "https://www.wanted.co.kr", delay=1.0)

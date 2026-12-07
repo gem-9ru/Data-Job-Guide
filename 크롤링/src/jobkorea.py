@@ -16,10 +16,8 @@ from common import Site, NOW, fetch_many_ckpt, parse_jobposting_ld, LD_EXTRA_COL
 
 INDEX = "https://www.jobkorea.co.kr/content/sitemapindex.xml"
 
-# [문제3] 이 스크립트가 자체 parse() 를 들고 있어서, 공용 파서에 넣은 주소 폴백
-#         (addressRegion 이 없고 streetAddress 만 있는 경우 대응)이 반영되지 않았다.
-#         그 결과 1차 수집에서 '지역' 컬럼이 전부 빈칸(채움률 0%)이었다.
-#         → 중복 구현을 지우고 공용 parse_jobposting_ld() 를 그대로 쓴다.
+# 공용 파서를 그대로 쓴다. 자체 parse() 를 두면 공용 파서의 주소 폴백
+# (addressRegion 없이 streetAddress 만 있는 경우)이 빠져 '지역'이 전부 빈칸이 된다.
 parse = parse_jobposting_ld
 
 

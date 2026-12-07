@@ -32,6 +32,7 @@ w = pd.read_csv("out/워크넷_부산_월별_직종중분류.csv")
 pub = w[(w.지표=="신규구인인원") & (w.표=="4-2")].groupby("대분류코드")["부산"].sum()
 sup = w[(w.지표=="신규구직건수") & (w.표=="5-2")].groupby("대분류코드")["부산"].sum()
 ratio = (pub / sup).reindex(range(10))
+# 원본 공고는 연락처·재배포 문제로 저장소에 없다 — 크롤링/ 수집 코드로 재생성한다.
 c = pd.read_csv("data/채용공고/부산_공고_분석용.csv")
 c = c[c.직종대분류 != "미분류"]; c["코드"] = c.직종대분류.map(CRAWL)
 DEMAND = {

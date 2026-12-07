@@ -13,7 +13,7 @@
 from common import Site, NOW
 
 API = "https://www.catch.co.kr/api/v1.0/recruit/information/getRecruitList"
-PAGE_SIZE, MAX_PAGE = 30, 120   # 1차 40페이지(1,200건) 상한 → 전체 3,201건 커버하도록 상향
+PAGE_SIZE, MAX_PAGE = 30, 120   # 전체 3,201건을 덮도록 넉넉히
 BASE = {"Keyword": "", "JobCode": "", "Sido": "", "Career": "", "JCode": "", "Size": "",
         "EduLevel": "", "WorkPosition": "", "CompID": "", "GroupCode": "", "Sort": "0",
         "pageSize": PAGE_SIZE, "onRecruitYN": "Y"}

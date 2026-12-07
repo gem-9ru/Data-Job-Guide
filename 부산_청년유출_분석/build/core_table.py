@@ -21,6 +21,7 @@ t["서울구인%"] = (dem_se / dem_se.sum() * 100).values
 t["LQ_대전국"] = t["구인%"] / t["전국구인%"]
 
 # 우리 크롤링 (민간 채널)
+# 원본 공고는 연락처·재배포 문제로 저장소에 없다 — 크롤링/ 수집 코드로 재생성한다.
 c = pd.read_csv("data/채용공고/부산_공고_분석용.csv")
 c = c[c.직종대분류 != "미분류"]
 crawl = c.직종대분류.value_counts(normalize=True) * 100

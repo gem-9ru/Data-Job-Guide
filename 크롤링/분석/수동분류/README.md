@@ -6,7 +6,7 @@
 분류표를 보고 사람이 붙이면 해결됩니다.
 
 ```bash
-python3 src/pipeline/keco_manual.py sheet    # 시트 다시 만들기 (이미 만들어 뒀습니다)
+python3 src/pipeline/keco_manual.py sheet    # 시트 다시 만들기
 python3 src/pipeline/keco_manual.py apply    # 채운 시트 검증 + 반영
 ```
 
@@ -18,7 +18,7 @@ python3 src/pipeline/keco_manual.py apply    # 채운 시트 검증 + 반영
 |---|---:|---|
 | `0_직종코드_분류표.csv` | 1,130 | **참조용.** 대분류 → 중분류 → 코드 순 정렬 |
 | **`1_토큰_분류.csv`** | **300** | ⭐ 먼저 이걸 채우세요. 미분류의 **51%**(1,969건)가 걸립니다 |
-| `2_공고_분류.csv` | 1,885 | 토큰으로 안 걸리는 공고. 한 줄씩 |
+| `2_공고_분류.csv` | 1,885 | 토큰으로 안 걸리는 공고. 한 줄씩 (공고 원문이 들어 있어 저장소 미포함 — `keco_manual.py sheet` 로 재생성) |
 
 ## 왜 둘로 나눴나
 

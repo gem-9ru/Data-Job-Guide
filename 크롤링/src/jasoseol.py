@@ -14,7 +14,7 @@
 [robots] Disallow 는 /crt/*, /core, /rocket_correction, /coach-sellers, /webview/,
         /demo/ 뿐이고 나머지는 Allow: / → 이 엔드포인트는 허용 범위.
 
-[2차 보강] 목록 API 응답에 직무·지역이 없어 1차 수집에서 둘 다 채움률 0% 였다.
+[상세 보강] 목록 API 응답에 직무·지역이 없어 목록만으로는 둘 다 채움률 0% 다.
         상세 페이지 __NEXT_DATA__ 를 확인한 결과
           · 직무: initialEmploymentCompany.employments[].field  → 확보 가능
           · 지역: metaTags.seo_recruit.jobLocation 이 빈 배열      → **원본에 없음**

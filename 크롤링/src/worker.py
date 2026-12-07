@@ -14,7 +14,7 @@ from common import Site, fetch_many, parse_jobposting_ld, DATA, LD_EXTRA_COLS
 
 ROOT = "https://www.worker.co.kr"
 CATS = ["all", "eng", "con", "ccp", "int", "hh"]
-LIMIT = 2000   # 1차 700 상한에서 수집 URL 1,696건을 다 못 담아 상향
+LIMIT = 2000   # 수집 URL 1,696건을 다 담도록
 
 def parse(u, r):
     r.encoding = "euc-kr"            # 문제2 대응
@@ -47,7 +47,7 @@ def main():
             found |= {m for m in re.findall(r"winopen\('(/view\.asp[^']+)'", r.text)}   # 문제3 대응
             for h in found:
                 # [문제5] winopen 으로 열리는 /view.asp 는 '팝업용 경량 페이지'라 JSON-LD 가 없다.
-                # 이걸 그대로 요청하면 파서가 None 을 돌려줘 전부 실패로 집계된다(1차 실행 실패 365건의 정체).
+                # 이걸 그대로 요청하면 파서가 None 을 돌려줘 전부 실패로 집계된다(실패 365건의 원인이었다).
                 # 같은 공고의 정식 페이지 /job/view.asp?jobid=..&no=.. 에는 JSON-LD 가 있으므로 URL 을 정규화한다.
                 no = re.search(r"[?&]no=(\d+)", h)
                 jid = re.search(r"[?&]jobid=(\w+)", h)

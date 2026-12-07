@@ -281,7 +281,7 @@ def cmd_build():
         rec["직종추정코드"] = est
         rec["직종추정명"] = m.name.get(est, "")
         rec["직종추정근거"] = ebasis
-        # 팀이 쓰는 13대분류.
+        # 프로젝트 13대분류.
         #   ① 확정 코드가 있으면 거기서 파생
         #   ② 없으면 사전이 준 13분류
         #   ③ 없으면 추정 6자리에서 파생
@@ -405,7 +405,7 @@ def cmd_build():
 
 
 def cmd_table():
-    """팀 조인용 계층표. 라벨 체계는 문서마다 다르니 **6자리 코드로 조인**한다."""
+    """조인용 계층표. 라벨 체계는 문서마다 다르니 **6자리 코드로 조인**한다."""
     m = Master()
     out = BASE / "data" / "keco" / "직종코드_계층.csv"
     with out.open("w", newline="", encoding="utf-8-sig") as f:
